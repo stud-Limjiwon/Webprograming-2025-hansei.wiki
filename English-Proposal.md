@@ -1,5 +1,5 @@
-# 2025 HANSEI UNIVERSITY WEB-PROGRAMING
-
+2025 HANSEI UNIVERSITY WEB-PROGRAMING
+# BRIDGE - IoT-Connected Services for the Disabled
 ## Summary
 BRIDGE is an IoT-based web service for personalized accessibility automation. This web service helps users with disabilities and the elderly overcome manual operating barriers by defining personalized accessibility profiles and managing the data to be linked to the IoT system.
 
