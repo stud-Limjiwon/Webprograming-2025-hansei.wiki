@@ -1,5 +1,4 @@
-**BRIDGE ‐ IoT‐Connected Services for the Disabled(장애인을 위한 IoT 연동 서비스)**
-# 2025 HANSEI UNIVERSITY WEB-PROGRAMING 
+# **BRIDGE ‐ IoT‐Connected Services for the Disabled(장애인을 위한 IoT 연동 서비스)**
 ## BIRDGE
 /{브랜드 로고](BRIDGE/로고.png)
 
