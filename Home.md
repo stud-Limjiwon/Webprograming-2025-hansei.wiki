@@ -1,6 +1,7 @@
 2025 HANSEI UNIVERSITY WEB‐PROGRAMING
 # **BRIDGE - 장애인을 위한 IoT 연동 서비스**
-/{브랜드 로고](BRIDGE/로고.png)
+<img width="300" height="250" alt="브랜드로고" src="https://github.com/user-attachments/assets/47bdffe7-d8bd-4b75-a8ef-0d14d679e039" />
+
 ## 요약
 BRIDGE는 IoT 기반의 개인화 접근성 자동화 웹 서비스입니다. 본 웹 서비스는 장애인과 고령층이 수동적인 조작 장벽을 해소할 수 있도록, 개인화된 접근성 프로필을 정의하고 IoT 시스템에 연동될 데이터를 관리합니다.
 
@@ -33,7 +34,9 @@ BRIDGE는 기존의 수동적 접근성 시스템의 한계를 극복하고, 개
 | 최대 가치 | 사용자 개입 노력 제로를 목표로 한 선제적 시스템. | 사용자에게 여전히 시작점 조작을 요구하는 수동적 시스템. |
 
 ## 웹 클라이언트 시스템 아키텍처
-![기술 스택](BRIDGE/이미지 추가.png)
+<img width="380" height="220" alt="이미지 추가" src="https://github.com/user-attachments/assets/f41bf8b1-897e-4ab6-a4bc-438c901aee2f" />
+
+
   * `HTML`: WAI-ARIA 속성 및 의미론적 태그를 사용하여 접근성 설정 UI의 논리적 구조 구현.
   * `CSS`: 고대비 테마 및 반응형 디자인을 적용하여 다양한 화면과 시각적 니즈에 대응.
   * `JavaScript`: 사용자 설정 데이터를 로컬 저장소에 관리하고, QR/NFC 데이터 생성 및 렌더링 로직 구현.
