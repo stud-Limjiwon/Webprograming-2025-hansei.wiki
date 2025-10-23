@@ -14,7 +14,7 @@ BRIDGE는 IoT 기반의 개인화 접근성 자동화 웹 서비스입니다. �
 | **수행 기간** | 2025년 9월 3일~ 2025년 12월 17일 |
 | **핵심 기술** | 웹 프론트엔드(HTML/CSS/JavaScript) |
 | **주요 대상** | 키오스크/은행 ATM 등 특정 기기 이용에 어려움을 겪는 장애인 |
-| **UI/UX** | 피그마 프로토타입 (링크 첨부 예정) — 직관적 인터페이스와 단순한 접근성 설정 중심 설계 |
+| **UI/UX** | [피그마 프로토타입](https://www.figma.com/design/X7RrlDysDkstcRikAA0ipO/web-programming?node-id=40-747&t=zCVct50kyhQUIszu-1) — 직관적 인터페이스와 단순한 접근성 설정 중심 설계 |
 
 ## 프로젝트 배경
 1. 사회적 배경
